@@ -1,0 +1,105 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Little Lift</title>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+    <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@400;500&display=swap" rel="stylesheet">
+
+    <link rel="stylesheet" href="style.css">
+    <link rel="icon" href="OIP.jpg">
+
+</head>
+
+<body>
+
+    <div class="container">
+
+        <header class="top-line"></header>
+
+        <main>
+
+            <section class="hero">
+
+                <p class="eyebrow">YOUR DAILY DOSE OF GOOD</p>
+
+                <h1>Small words. Big mood.</h1>
+
+                <p class="subtitle">
+                    A little inspiration, a little laughter. A moment just for you.
+                </p>
+
+                <div class="mode-switch">
+
+                    <button class="mode-button active" id="quotesMode">
+                        ↝ &nbsp; Quotes
+                    </button>
+
+                    <button class="mode-button" id="jokesMode">
+                        ☺ &nbsp; Jokes
+                    </button>
+
+                </div>
+
+                <div class="quote-card">
+
+                    <div class="card-header">
+                        <span id="category">A LITTLE PERSPECTIVE</span>
+                        <span id="number">NO. 001</span>
+                    </div>
+
+                    <div class="quote-mark">“</div>
+
+                    <div class="quote-content">
+
+                        <h2 id="quoteText">
+                            “Nothing is worth more
+                            than this day.”
+                        </h2>
+
+                        <p id="quoteAuthor">
+                            — Johann Wolfgang von Goethe
+                        </p>
+
+                    </div>
+
+                    <div class="card-footer">
+                        <span id="caption">A moment of clarity.</span>
+                    </div>
+
+                </div>
+
+                <button class="inspire-button" id="newButton">
+                    ⟳ &nbsp; A little more inspiration
+                </button>
+
+                <p class="hint">
+                    Or press the spacebar for a fresh thought
+                </p>
+
+                <p id="status"></p>
+
+            </section>
+
+        </main>
+
+        <footer>
+
+            <p>A small pause. A lighter day.</p>
+
+            <p>A little lift, whenever you need one.</p>
+
+        </footer>
+
+    </div>
+
+    <script src="script.js"></script>
+
+</body>
+</html>

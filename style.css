@@ -1,0 +1,253 @@
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    background: #eeede8;
+    color: #30332e;
+    font-family: "DM Sans", sans-serif;
+}
+
+.container {
+    width: 100%;
+    max-width: 1440px;
+    min-height: 100vh;
+    margin: auto;
+    padding: 0 4.8%;
+    background: #faf9f3;
+    display: flex;
+    flex-direction: column;
+}
+
+.top-line {
+    height: 59px;
+    border-bottom: 1px solid #e7e5da;
+}
+
+.hero {
+    text-align: center;
+    padding-top: 19px;
+}
+
+.eyebrow {
+    color: #c8401d;
+    font-size: 9px;
+    font-weight: 700;
+    letter-spacing: 1.8px;
+    margin-bottom: 10px;
+}
+
+h1 {
+    font-family: "Playfair Display", Georgia, serif;
+    font-size: clamp(38px, 5vw, 47px);
+    font-weight: 400;
+    letter-spacing: -1.8px;
+    line-height: 1.2;
+}
+
+.subtitle {
+    color: #85877d;
+    font-size: 11px;
+    margin-top: 5px;
+}
+
+.mode-switch {
+    width: 252px;
+    height: 37px;
+    margin: 22px auto 19px;
+    padding: 3px;
+    display: flex;
+    background: #eeede4;
+    border-radius: 30px;
+}
+
+.mode-button {
+    width: 50%;
+    border: none;
+    border-radius: 30px;
+    background: transparent;
+    color: #77796f;
+    font-size: 11px;
+    cursor: pointer;
+    transition: .2s;
+}
+
+.mode-button.active {
+    background: #30332e;
+    color: white;
+}
+
+.quote-card {
+    width: 100%;
+    max-width: 718px;
+    height: 223px;
+    margin: auto;
+    padding: 19px 23px 0;
+    background: #f3f0cf;
+    border-radius: 13px;
+    position: relative;
+    display: flex;
+    flex-direction: column;
+}
+
+.card-header {
+    display: flex;
+    justify-content: space-between;
+    color: #666957;
+    font-size: 8px;
+    font-weight: 600;
+    letter-spacing: 1.2px;
+}
+
+.card-header span:last-child {
+    font-weight: 400;
+    letter-spacing: 0;
+}
+
+.quote-mark {
+    position: absolute;
+    top: 43px;
+    left: 24px;
+    color: #d9d39a;
+    font-family: Georgia, serif;
+    font-size: 65px;
+}
+
+.quote-content {
+    flex: 1;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    padding: 10px 65px 0;
+}
+
+.quote-content h2 {
+    max-width: 450px;
+    font-family: "Playfair Display", Georgia, serif;
+    font-size: 31px;
+    font-weight: 400;
+    line-height: 1.2;
+    letter-spacing: -1px;
+}
+
+.quote-content p {
+    color: #77796e;
+    font-size: 9px;
+    margin-top: 16px;
+}
+
+.card-footer {
+    height: 39px;
+    border-top: 1px solid #e4e0bd;
+    display: flex;
+    align-items: center;
+    color: #77796e;
+    font-size: 9px;
+}
+
+.inspire-button {
+    display: block;
+    width: 201px;
+    height: 39px;
+    margin: 19px auto 0;
+    border: none;
+    border-radius: 30px;
+    background: #c8401d;
+    color: white;
+    font-size: 10px;
+    cursor: pointer;
+    transition: .2s;
+}
+
+.inspire-button:hover {
+    background: #a93216;
+    transform: translateY(-2px);
+}
+
+.hint {
+    color: #85877d;
+    font-size: 9px;
+    margin-top: 14px;
+}
+
+#status {
+    min-height: 14px;
+    margin-top: 5px;
+    color: #77796e;
+    font-size: 9px;
+}
+
+footer {
+    height: 59px;
+    margin-top: auto;
+    border-top: 1px solid #e7e5da;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    color: #85877d;
+    font-size: 9px;
+}
+
+/* Mobile */
+
+@media (max-width: 600px) {
+
+    .container {
+        padding: 0 20px;
+    }
+
+    .top-line {
+        height: 45px;
+    }
+
+    .hero {
+        padding-top: 30px;
+    }
+
+    h1 {
+        font-size: 35px;
+        letter-spacing: -1.5px;
+    }
+
+    .subtitle {
+        max-width: 300px;
+        margin: 8px auto 0;
+        line-height: 1.6;
+    }
+
+    .mode-switch {
+        margin-top: 22px;
+    }
+
+    .quote-card {
+        height: 245px;
+        padding: 17px 16px 0;
+    }
+
+    .quote-mark {
+        top: 43px;
+        left: 13px;
+        font-size: 52px;
+    }
+
+    .quote-content {
+        padding: 15px 17px 0;
+    }
+
+    .quote-content h2 {
+        font-size: 25px;
+    }
+
+    footer {
+        font-size: 8px;
+        gap: 10px;
+    }
+
+}
+.quote-content h2 {
+    white-space: pre-line;
+}
