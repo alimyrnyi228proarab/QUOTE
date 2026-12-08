@@ -9,7 +9,7 @@ The main purpose of this project is to help people improve their mood through sh
 Users can generate random quotes, switch to jokes and discover new content with one click.
 
 ## FIGMA - [CLICK ME](https://www.figma.com/design/FRBg4zPE2voIiJYPbG8Jox/Untitled?t=WCYiKfHZwKJr6tK7-1)
-## PRESENTATION - [CLICK ME](https://www.canva.com/design/DAHc8iUjuxI/LrRtuXYuuNjhapXSWA6mgw/edit?ui=e30)
+## PRESENTATION - [CLICK ME]https://drive.google.com/file/d/1KRQO2AcZCIsmDGbMXhA8XPfQ97whs4cX/view?usp=sharing
 ## 2. Project Goals
 
 - Provide daily inspiration.
